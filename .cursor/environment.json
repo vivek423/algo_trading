@@ -1,0 +1,8 @@
+{
+  "name": "Algorithmic Trading System",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "user": "ubuntu",
+  "install": "pip install --no-cache-dir -r requirements.txt"
+}

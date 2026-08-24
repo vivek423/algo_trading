@@ -1,7 +1,7 @@
 kiteconnect==4.1.0
 python-dotenv==1.0.0
 requests==2.31.0
-numpy==1.24.4
+numpy==1.26.4
 pandas==2.0.3
 scipy==1.10.1
 matplotlib==3.7.2
@@ -15,7 +15,10 @@ seaborn==0.12.2
 statsmodels==0.14.0
 fsspec>=2023.5.0
 catboost==1.2.1
-pandas_ta==0.3.14b0
+# pandas_ta 0.3.14b0 was removed from PyPI (project went closed-source and now
+# requires Python >=3.12). Install the identical 0.3.14b source from a pinned
+# fork commit to keep the original indicator behavior on Python 3.11.
+pandas_ta @ git+https://github.com/hardywu/pandas-ta.git@b465491f226d9e07fffd4e59cd0affc9284521ca
 twilio==8.4.0
 backoff==2.2.1
 pytz==2023.3
